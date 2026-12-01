@@ -6,3 +6,10 @@
 
 # Yes we know that the codeSystem can't be obtained by the validator 
 WARNING: ConceptMap/StarSizeVsDrinkSize: ConceptMap.group[0].source: The Source Code System https://customerservice.starbucks.com/app/answers/detail/a_id/3113 is not fully defined and populated, and no sourceScope is specified, so the source code checking will not be performed
+No definition could be found for URL value 'https://customerservice.starbucks.com/app/answers/detail/a_id/3113'
+
+# inherited from core
+The extension http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet%
+
+# yes, understood
+The codes Small and Tall are both mapped to SMALL as 'equivalent', which means that they have the same meaning

@@ -9,3 +9,5 @@ Thumbs.db
 *.jar
 *.bak
 .index.json
+/*.sh
+/*.bat

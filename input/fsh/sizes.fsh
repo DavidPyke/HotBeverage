@@ -24,9 +24,9 @@ Usage: #definition
 * status = #active
 * experimental = false
 * date = 2022-03-09
-* targetCanonical = "http://www.fhir.org/guides/hotbeverage/ValueSet/HBDrinkSizeVS"
+* targetCanonical = Canonical(HBDrinkSizeVS)
 * group.source = "https://customerservice.starbucks.com/app/answers/detail/a_id/3113"
-* group.target = "http://www.fhir.org/guides/hotbeverage/ValueSet/HBDrinkSize"
+* group.target = Canonical(HBDrinkSize)
 * group.element[+].code = #Small
 * group.element[=].target.equivalence = #equal
 * group.element[=].target.code = #SMALL

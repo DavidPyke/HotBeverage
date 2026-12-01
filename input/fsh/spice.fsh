@@ -22,7 +22,7 @@ ValueSet: NoDecaf
 Title: "Decaf is for the weak"
 Description: "No, Just No"
 * ^experimental = false
-* SCT#64100000 "No"
+* SCT#64100000 "False"
 
 
 

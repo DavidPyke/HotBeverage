@@ -92,7 +92,7 @@ Description: "Nespresso introduces the VERTUO NEXT CLASSIC, the latest VERTUO Ne
 * deviceName.type = #manufacturer-name
 * modelNumber = "B084GYKJ58"
 * location.display = "coffee room"
-* url = "http://server.example.com/fhir/coffee"
+* url = "https://server.example.com/fhir/coffee"
 
 Instance: MakeCoffee
 InstanceOf: BrewedBeverage
