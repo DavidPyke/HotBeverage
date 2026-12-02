@@ -39,6 +39,7 @@ parameters:  # see https://confluence.hl7.org/display/FHIR/Implementation+Guide+
   apply-version: 'true'
   propagate-status: 'true'
   pin-canonicals: pin-multiples
+  auto-oid-root: 2.16.840.1.113883.4.642.40.1006
   
 # ╭────────────────────────────────────────────menu.xml────────────────────────────────────────────╮
 # │  To use a provided input/includes/menu.xml file, delete the "menu" property below.             │
